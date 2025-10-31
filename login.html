@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Guntur Bites</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR added by assistant -->
+<style>
+/* Simple responsive navbar */
+#swiggyNav{display:flex;align-items:center;gap:16px;padding:10px 18px;background:#fff;border-bottom:1px solid #e6e6e6;box-shadow:0 1px 6px rgba(0,0,0,0.03);font-family:Arial,Helvetica,sans-serif;position:sticky;top:0;z-index:9999;}
+#swiggyNav .brand{font-weight:700;color:#0b74de;text-decoration:none;font-size:18px;}
+#swiggyNav .nav-right{margin-left:auto;display:flex;align-items:center;gap:10px;}
+#swiggyNav select {padding:6px;border-radius:6px;border:1px solid #ccc;}
+#swiggyNav a.button{padding:8px 10px;border-radius:6px;text-decoration:none;border:1px solid transparent;}
+#swiggyNav a.signup{color:#0b74de;border:1px solid #0b74de;background:transparent;}
+#swiggyNav a.cart{background:#0b74de;color:#fff;}
+#cartBadge{background:#ff4d4f;color:white;padding:2px 6px;border-radius:12px;font-size:12px;margin-left:6px;}
+@media (max-width:600px){
+  #swiggyNav{flex-wrap:wrap;gap:8px;}
+  #swiggyNav .brand{flex-basis:100%;}
+}
+</style>
+<div id="swiggyNav">
+  <a class="brand" href="index.html">SWIG</a>
+  <nav style="display:flex;gap:12px;margin-left:12px;">
+    <a href="index.html">Home</a>
+    <a href="index.html#restaurants">Restaurants</a>
+  </nav>
+  <div class="nav-right">
+    <label for="venueSelect" style="font-size:14px;">Venue:</label>
+    <select id="venueSelect" aria-label="Select venue">
+      <option value="">--Select Venue--</option>
+      <option value="anandabhavan">Anandabhavan</option>
+<option value="barbeque_nation">Barbeque Nation</option>
+<option value="barkaas">Barkaas</option>
+<option value="gismat">Gismat</option>
+<option value="godavari">Godavari</option>
+<option value="hotel_subhani">Hotel Subhani</option>
+<option value="index">Index</option>
+<option value="mayuri">Mayuri</option>
+<option value="mourya">Mourya</option>
+<option value="pawan">Pawan</option>
+<option value="pizza_world">Pizza World</option>
+<option value="tonique">Tonique</option>
+<option value="viceroy">Viceroy</option>
+    </select>
+    <a href="signup.html" class="button signup">Signup</a>
+    <a href="cart.html" class="button cart" id="cartLink">Cart <span id="cartBadge">0</span></a>
+  </div>
+</div>
+<!-- end NAVBAR -->
+
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Guntur Bites</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="signup.html">Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Login Form -->
+  <main class="auth-wrapper">
+    <div class="auth-card">
+      <h2>Login</h2>
+      <!-- add id to form to target it -->
+      <form id="loginForm">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+        <p class="alt-link">
+          Don’t have an account? <a href="signup.html">Sign Up</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Guntur Bites</small>
+    </div>
+  </footer>
+
+  <!-- JS for alert -->
+  <script>
+    // when form is submitted
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // stop form from actually submitting
+      // show alert
+      alert("You have successfully logged in!");
+      // optionally redirect to home page:
+      // window.location.href = "index.html";
+    });
+  </script>
+<script src="assets/js/cart.js"></script>
+</body>
+</html>
